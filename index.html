@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larissa Santos | Nutrição Premium</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: url('fundo5.jpeg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            z-index: 1000;
+        }
+
+        nav h2 {
+            font-family: 'Playfair Display', serif;
+            color: #2e7d32;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-box {
+            background: rgba(255, 255, 255, 0.92);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1.5s ease;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-family: 'Playfair Display', serif;
+            color: #2e7d32;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* BOTÕES NEON BASE */
+        .neon-btn {
+            position: relative;
+            display: inline-block;
+            padding: 14px 28px;
+            margin: 10px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 30px;
+            overflow: hidden;
+            background: #111;
+        }
+
+        .neon-btn span {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* BORDA NEON */
+        .neon-btn::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, red, purple, blue, red);
+            background-size: 400%;
+            filter: blur(8px);
+            animation: neon 6s linear infinite;
+        }
+
+        .neon-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: #111;
+            border-radius: 30px;
+        }
+
+        /* VARIAÇÕES */
+        .whats::before {
+            background: linear-gradient(45deg, #25d366, #1ebe5d, #25d366);
+        }
+
+        .insta::before {
+            background: linear-gradient(45deg, #E1306C, #C13584, #833AB4);
+        }
+
+        .agendar::before {
+            background: linear-gradient(45deg, #2e7d32, #66bb6a, #2e7d32);
+        }
+
+        /* HOVER */
+        .neon-btn:hover {
+            transform: scale(1.08);
+        }
+
+        /* SEÇÕES */
+        section {
+            padding: 80px 20px;
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .servicos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 30px;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #2e7d32;
+            color: white;
+        }
+
+        /* WHATS FLOAT */
+        .float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        /* ANIMAÇÃO */
+        @keyframes neon {
+            0% {
+                background-position: 0%;
+            }
+
+            100% {
+                background-position: 400%;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h2>Larissa Santos</h2>
+    </nav> <!-- HERO -->
+    <div class="hero">
+        <div class="hero-box">
+            <h1>Nutrição Premium</h1>
+            <p>Saúde, estética e bem-estar com acompanhamento profissional</p> <br> <!-- BOTÕES NEON --> <a
+                href="https://wa.me/5573998274569" target="_blank" class="neon-btn whats"> <span>WhatsApp</span> </a> <a
+                href="https://instagram.com/nutri.larissasants" target="_blank" class="neon-btn insta">
+                <span>Instagram</span> </a> <a href="#agenda" class="neon-btn agendar"> <span>Agendar</span> </a>
+        </div>
+    </div> <!-- SERVIÇOS -->
+    <section>
+        <div class="container">
+            <h2>Serviços</h2>
+            <div class="servicos">
+                <div class="card">
+                    <h3>Emagrecimento</h3>
+                    <p>Resultados reais com acompanhamento personalizado.</p>
+                </div>
+                <div class="card">
+                    <h3>Hipertrofia</h3>
+                    <p>Plano alimentar focado em ganho muscular.</p>
+                </div>
+                <div class="card">
+                    <h3>Nutrição Clínica</h3>
+                    <p>Cuidado completo para sua saúde.</p>
+                </div>
+            </div>
+        </div>
+        <section id="agenda">
+            <div class="container">
+
+                <h2>Agendamento</h2>
+
+                <input type="text" id="nome" placeholder="Seu nome">
+
+                <div id="calendario"></div>
+
+                <h3>Horários disponíveis</h3>
+                <div id="horarios"></div>
+
+                <br>
+
+                <a href="#" class="neon-btn agendar" onclick="enviar()">
+                    <span>Confirmar Agendamento</span>
+                </a>
+
+            </div>
+        </section>
+
+        <style>
+            /* CALENDÁRIO */
+            #calendario {
+                margin-top: 20px;
+                background: #fff;
+                padding: 20px;
+                border-radius: 15px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            }
+
+            .cal-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 15px;
+            }
+
+            .cal-grid {
+                display: grid;
+                grid-template-columns: repeat(7, 1fr);
+                gap: 8px;
+            }
+
+            /* DIAS DA SEMANA */
+            .dia-semana {
+                font-weight: bold;
+                text-align: center;
+                padding: 8px 0;
+                background: transparent;
+            }
+
+            /* DIAS */
+            .dia {
+                padding: 10px;
+                text-align: center;
+                border-radius: 10px;
+                cursor: pointer;
+                background: #f1f1f1;
+                transition: 0.2s;
+            }
+
+            .dia:hover {
+                background: #2e7d32;
+                color: #fff;
+            }
+
+            .bloqueado {
+                background: #ddd;
+                color: #999;
+                pointer-events: none;
+            }
+
+            .selecionado {
+                background: #2e7d32;
+                color: #fff;
+            }
+
+            /* HORÁRIOS */
+            #horarios {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin-top: 15px;
+            }
+
+            .hora {
+                padding: 10px 15px;
+                background: #f1f1f1;
+                border-radius: 20px;
+                cursor: pointer;
+                transition: 0.2s;
+            }
+
+            .hora:hover {
+                background: #2e7d32;
+                color: #fff;
+            }
+
+            .hora.selecionado {
+                background: #2e7d32;
+                color: #fff;
+            }
+        </style>
+
+        <script>
+
+            let dataSelecionada = "";
+            let horaSelecionada = "";
+
+            const horariosPadrao = [
+                "08:00", "09:00", "10:00", "11:00",
+                "14:00", "15:00", "16:00", "17:00"
+            ];
+
+            let hoje = new Date();
+            let mesAtual = hoje.getMonth();
+            let anoAtual = hoje.getFullYear();
+
+            function gerarCalendario() {
+
+                const calendario = document.getElementById("calendario");
+                calendario.innerHTML = "";
+
+                let primeiroDia = new Date(anoAtual, mesAtual, 1).getDay();
+                let ultimoDia = new Date(anoAtual, mesAtual + 1, 0).getDate();
+
+                let header = `
+            <div class="cal-header">
+            <button onclick="mesAnterior()">◀</button>
+            <h3>${nomeMes(mesAtual)} ${anoAtual}</h3>
+            <button onclick="proximoMes()">▶</button>
+            </div>
+            `;
+
+                let grid = '<div class="cal-grid">';
+
+                /* DIAS DA SEMANA */
+                const diasSemana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+
+                diasSemana.forEach(d => {
+                    grid += `<div class="dia-semana">${d}</div>`;
+                });
+
+                /* ESPAÇOS INICIAIS */
+                for (let i = 0; i < primeiroDia; i++) {
+                    grid += "<div></div>";
+                }
+
+                /* DIAS DO MÊS */
+                for (let dia = 1; dia <= ultimoDia; dia++) {
+
+                    let data = new Date(anoAtual, mesAtual, dia);
+                    let diaSemana = data.getDay();
+
+                    let classe = "dia";
+
+                    if (diaSemana === 0) {
+                        classe += " bloqueado"; // domingo
+                    }
+
+                    grid += `<div class="${classe}" onclick="selecionarDia(this, ${dia})">${dia}</div>`;
+                }
+
+                grid += "</div>";
+
+                calendario.innerHTML = header + grid;
+            }
+
+            function nomeMes(mes) {
+                const nomes = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+                    "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
+                return nomes[mes];
+            }
+
+            function mesAnterior() {
+                mesAtual--;
+                if (mesAtual < 0) {
+                    mesAtual = 11;
+                    anoAtual--;
+                }
+                gerarCalendario();
+            }
+
+            function proximoMes() {
+                mesAtual++;
+                if (mesAtual > 11) {
+                    mesAtual = 0;
+                    anoAtual++;
+                }
+                gerarCalendario();
+            }
+
+            function selecionarDia(elemento, dia) {
+
+                document.querySelectorAll(".dia").forEach(d => d.classList.remove("selecionado"));
+
+                elemento.classList.add("selecionado");
+
+                dataSelecionada = `${dia}/${mesAtual + 1}/${anoAtual}`;
+
+                gerarHorarios();
+            }
+
+            function gerarHorarios() {
+
+                const box = document.getElementById("horarios");
+                box.innerHTML = "";
+
+                horariosPadrao.forEach(h => {
+                    box.innerHTML += `<div class="hora" onclick="selecionarHora(this, '${h}')">${h}</div>`;
+                });
+
+            }
+
+            function selecionarHora(elemento, hora) {
+
+                document.querySelectorAll(".hora").forEach(h => h.classList.remove("selecionado"));
+
+                elemento.classList.add("selecionado");
+
+                horaSelecionada = hora;
+            }
+
+            function enviar() {
+
+                let nome = document.getElementById("nome").value;
+
+                if (!nome || !dataSelecionada || !horaSelecionada) {
+                    alert("Preencha nome, data e horário!");
+                    return;
+                }
+
+                let texto = `Olá, meu nome é ${nome}. Gostaria de agendar para ${dataSelecionada} às ${horaSelecionada}`;
+
+                let url = "https://wa.me/5573998274569?text=" + encodeURIComponent(texto);
+
+                window.open(url, "_blank");
+            }
+
+            gerarCalendario();
+
+        </script>
+</body>
+
+</html>
